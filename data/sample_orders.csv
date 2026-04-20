@@ -1,0 +1,3 @@
+order_id,title,location_label,date_label,latitude,longitude,zoom_scale,paper_size,orientation,style_name,marker_type,export_pdf,export_png
+1001,Our First Home,"BALMAIN, NSW",AUGUST 2020,-33.8585,151.1790,18000,A4,portrait,minimal_mono,heart,TRUE,TRUE
+1002,Where We Met,"BROOKLYN, NEW YORK",14 FEBRUARY 2022,40.6782,-73.9442,24000,A3,portrait,clean_black_white,heart,TRUE,TRUE

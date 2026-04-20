@@ -1,0 +1,2 @@
+This project is intended to run inside the ArcGIS Pro Python environment where `arcpy` is already installed.
+No external pip dependencies are required for the core workflow.

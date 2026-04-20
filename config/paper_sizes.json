@@ -1,0 +1,6 @@
+{
+  "A4_portrait": {"width_mm": 210, "height_mm": 297, "orientation": "portrait"},
+  "A4_landscape": {"width_mm": 297, "height_mm": 210, "orientation": "landscape"},
+  "A3_portrait": {"width_mm": 297, "height_mm": 420, "orientation": "portrait"},
+  "A3_landscape": {"width_mm": 420, "height_mm": 297, "orientation": "landscape"}
+}
